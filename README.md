@@ -4,7 +4,7 @@
 
 **Quality of life, battle info and hangar mods for World of Tanks**
 
-![World of Tanks](https://img.shields.io/badge/World%20of%20Tanks-2.4.2.0-c8102e?style=for-the-badge)
+![World of Tanks](https://img.shields.io/badge/World%20of%20Tanks-2.4.2.1-c8102e?style=for-the-badge)
 ![Mods](https://img.shields.io/badge/Mods-25-2d2d2d?style=for-the-badge)
 ![Settings](https://img.shields.io/badge/Settings-Aslain%20Mod%20Menu-f5c870?style=for-the-badge)
 
@@ -22,7 +22,7 @@ This repository contains the public mods developed by **OldSkool**, the same one
 
 | | |
 |---|---|
-| **Game version** | World of Tanks **2.4.2.0** |
+| **Game version** | World of Tanks **2.4.2.1** |
 | **Settings menu** | Aslain's Mod Menu (included where needed) |
 | **UI framework** | OpenWG Gameface (included where needed) |
 
@@ -41,28 +41,28 @@ This repository contains the public mods developed by **OldSkool**, the same one
 
 | Mod | Version | Area | Download |
 |---|:---:|---|:---:|
-| [Average Damage Log](#average-damage-log) | 1.2.1 | Battle | [zip](average_damage_1.2.1.zip) |
-| [Battle Efficiency Calculator](#battle-efficiency-calculator) | 1.5.1 | Battle | [zip](battle_efficiency_1.5.1.zip) |
-| [High Caliber Display](#high-caliber-display) | 1.2.1 | Battle | [zip](high_caliber_1.2.1.zip) |
-| [SPG Hit Log](#spg-hit-log) | 2.0.2 | Battle | [zip](spg_hitlog_2.0.2.zip) |
-| [Tank Info Panel](#tank-info-panel) | 1.6.0 | Battle | [zip](tank_panel_1.6.0.zip) |
-| [Improved Debug Panel](#improved-debug-panel) | 1.2.3 | Battle | [zip](debug_panel_1.2.3.zip) |
+| [Average Damage Log](#average-damage-log) | 1.2.2 | Battle | [zip](average_damage_1.2.2.zip) |
+| [Battle Efficiency Calculator](#battle-efficiency-calculator) | 1.5.2 | Battle | [zip](battle_efficiency_1.5.2.zip) |
+| [High Caliber Display](#high-caliber-display) | 1.2.2 | Battle | [zip](high_caliber_1.2.2.zip) |
+| [SPG Hit Log](#spg-hit-log) | 2.0.3 | Battle | [zip](spg_hitlog_2.0.3.zip) |
+| [Tank Info Panel](#tank-info-panel) | 1.6.1 | Battle | [zip](tank_panel_1.6.1.zip) |
+| [Improved Debug Panel](#improved-debug-panel) | 1.2.4 | Battle | [zip](debug_panel_1.2.4.zip) |
 | [Sixth Sense](#sixth-sense) | 1.6.0 | Battle | [zip](sixth_sense_1.6.0.zip) |
-| [Advanced Spotted Messenger](#advanced-spotted-messenger) | 2.0.0 | Battle | [zip](spot_alert_2.0.0.zip) |
-| [Damage Stickers](#damage-stickers) | 1.0.3 | Battle | [zip](damage_stickers_1.0.3.zip) |
-| [Camo Remover](#camo-remover) | 1.0.0 | Battle | [zip](camo_remover_1.0.0.zip) |
+| [Advanced Spotted Messenger](#advanced-spotted-messenger) | 2.0.1 | Battle | [zip](spot_alert_2.0.1.zip) |
+| [Damage Stickers](#damage-stickers) | 1.1.0 | Battle | [zip](damage_stickers_1.1.0.zip) |
+| [Camo Remover](#camo-remover) | 1.0.1 | Battle | [zip](camo_remover_1.0.1.zip) |
 | [Destroyed Vehicles Marker](#destroyed-vehicles-marker) | 1.0.6 | Battle | [zip](destroyed_position_1.0.6.zip) |
 | [Killshot Sound](#killshot-sound) | 1.0.7 | Battle | [zip](kill_shot_sound_1.0.7.zip) |
-| [Enemy Spotted Status](#enemy-spotted-status) | 1.4.2 | Players panel | [zip](spotted_status_1.4.2.zip) |
-| [Players Panel HP](#players-panel-hp) | 1.4.0 | Players panel | [zip](players_panel_hp_1.4.0.zip) |
+| [Enemy Spotted Status](#enemy-spotted-status) | 1.4.3 | Players panel | [zip](spotted_status_1.4.3.zip) |
+| [Players Panel HP](#players-panel-hp) | 1.4.1 | Players panel | [zip](players_panel_hp_1.4.1.zip) |
 | [Ingame Friends Marker](#ingame-friends-marker) | 1.1.6 | Players panel | [zip](friends_marker_1.1.6.zip) |
-| [Advanced TechTree](#advanced-techtree) | 0.1.7 | Hangar | [zip](advanced_techtree_0.1.7.zip) |
+| [Advanced TechTree](#advanced-techtree) | 0.1.8 | Hangar | [zip](advanced_techtree_0.1.8.zip) |
 | [TechTree Gunmark and Mastery Badge Display](#techtree-gunmark-and-mastery-badge-display) | 1.1.1 | Hangar | [zip](techtree_stats_1.1.1.zip) |
-| [Mastery Requirements in Hangar](#mastery-requirements-in-hangar) | 1.3.1 | Hangar | [zip](masterys_in_hangar_1.3.1.zip) |
-| [X5 Counter](#x5-counter) | 1.1.1 | Hangar | [zip](x5counter_1.1.1.zip) |
-| [Battle Button](#battle-button) | 1.1.3 | Hangar | [zip](battle_button_1.1.3.zip) |
+| [Mastery Requirements in Hangar](#mastery-requirements-in-hangar) | 1.3.2 | Hangar | [zip](masterys_in_hangar_1.3.2.zip) |
+| [X5 Counter](#x5-counter) | 1.1.2 | Hangar | [zip](x5counter_1.1.2.zip) |
+| [Battle Button](#battle-button) | 1.1.4 | Hangar | [zip](battle_button_1.1.4.zip) |
 | [Smart Tweaker](#smart-tweaker) | 1.3.0 | Hangar and battle | [zip](smartTweaker_1.3.0.zip) |
-| [Auto Ignore](#auto-ignore) | 1.1.2 | Social | [zip](auto_ignore_1.1.2.zip) |
+| [Auto Ignore](#auto-ignore) | 1.1.3 | Social | [zip](auto_ignore_1.1.3.zip) |
 | [Contact Cleaner](#contact-cleaner) | 1.3.2 | Social | [zip](contact_cleaner_1.3.2.zip) |
 | [Invites Blocker](#invites-blocker) | 1.0.5 | Social | [zip](invite_blocker_1.0.5.zip) |
 | [OldSkool Players Panel API](#oldskool-players-panel-api) | 1.0.2 | Library | [zip](playerspanel_api_1.0.2.zip) |
